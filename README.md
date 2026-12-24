@@ -209,17 +209,6 @@ To receive notifications:
 ### Kanban Board
 ![Kanban Board](screenshots/kanban-board.png)
 
-### Dashboard
-
-![TaskFlow Dashboard](screenshots/dashboard.png)
-
-### Task Management
-
-![Task Management](screenshots/task-management.png)
-
-### Kanban Board
-
-![Kanban Board](screenshots/kanban-board.png)
 
 ## 🤖 AI-Assisted Development Experience
 
