@@ -209,19 +209,6 @@ To receive notifications:
 ### Kanban Board
 ![Kanban Board](screenshots/kanban-board.png)
 
-
-## 🤖 AI-Assisted Development Experience
-
-AI coding assistance was used during development to support implementation, debugging, and understanding of the application.
-
-Development activities included:
-
-- Understanding and improving the React component structure.
-- Implementing and debugging task management API integration.
-- Working on browser push notifications and reminder functionality.
-- Improving dashboard layout and task card styling.
-- Reviewing errors and testing application behaviour.
-
 ## 🤖 AI-Assisted Development Experience (CodeZero)
 
 I used the CodeZero VS Code extension during TaskFlow development for coding assistance, debugging, implementation guidance, and reviewing existing configurations.
