@@ -222,15 +222,27 @@ Development activities included:
 - Improving dashboard layout and task card styling.
 - Reviewing errors and testing application behaviour.
 
-AI suggestions were reviewed and tested during development. API endpoints, database connectivity, task operations, and browser notification delivery were independently checked.
+## 🤖 AI-Assisted Development Experience (CodeZero)
 
-## 🎯 Future Improvements
+I used the CodeZero VS Code extension during TaskFlow development for coding assistance, debugging, implementation guidance, and reviewing existing configurations.
 
-- User authentication and individual student accounts.
-- Drag-and-drop Kanban functionality.
-- Task categories and advanced filtering.
-- Dark and light theme selection.
-- Deployment with a live application URL.
+### Specific Development Activities
+
+1. **Backend API Development:** Used CodeZero to generate and review task routes and controller structures for CRUD operations.
+
+2. **Task Validation:** Used CodeZero to help implement and debug validation for task titles, priority levels, status values, and dates.
+
+3. **Dashboard Statistics:** Used CodeZero to work on backend dashboard statistics for total, pending, in-progress, and completed tasks.
+
+4. **Backend Debugging:** Used CodeZero to investigate issues involving ES module imports and exports, MongoDB ObjectId validation, and controller implementation.
+
+5. **Frontend Setup Verification:** Used CodeZero to inspect and verify the React, Vite, and Tailwind CSS configuration.
+
+### Independent Verification
+
+I reviewed the AI-generated suggestions, checked the relevant source code, ran the application, tested API endpoints, verified MongoDB connectivity, and tested task operations and browser notifications.
+
+AI assistance was used as a development aid. I reviewed and tested the implementation rather than relying blindly on generated code.
 
 ## 👨‍💻 Author
 
