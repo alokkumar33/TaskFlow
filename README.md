@@ -200,18 +200,14 @@ To receive notifications:
 
 ## 📸 Screenshots
 
-Add your actual application screenshots in a `screenshots` folder.
+### Dashboard
+![TaskFlow Dashboard](screenshots/dashboard.png)
 
-Example:
+### My Tasks
+![My Tasks](screenshots/my-tasks.png)
 
-```text
-screenshots/
-├── dashboard.png
-├── task-management.png
-└── kanban-board.png
-```
-
-Then display them here:
+### Kanban Board
+![Kanban Board](screenshots/kanban-board.png)
 
 ### Dashboard
 
