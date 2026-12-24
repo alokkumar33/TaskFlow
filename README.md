@@ -86,10 +86,12 @@ git clone https://github.com/alokkumar33/TaskFlow.git
 ### 2. Open the Project
 
 ```bash
-cd TaskFlow/temp
+cd TaskFlow
 ```
 
 ### 3. Install Frontend Dependencies
+
+Open a terminal:
 
 ```bash
 cd client
@@ -98,7 +100,7 @@ npm install
 
 ### 4. Install Backend Dependencies
 
-Open another terminal:
+Open another terminal from the TaskFlow root directory:
 
 ```bash
 cd server
@@ -137,13 +139,11 @@ npm run dev
 
 The backend runs at:
 
-```text
-http://localhost:3000
-```
+`http://localhost:3000`
 
 ### 7. Run the Frontend
 
-Open another terminal:
+Open another terminal from the TaskFlow root directory:
 
 ```bash
 cd client
@@ -152,10 +152,7 @@ npm run dev
 
 Open the application:
 
-```text
-http://localhost:5173
-```
-
+`http://localhost:5173`
 ## 🔗 API Endpoints
 
 ### Task APIs
